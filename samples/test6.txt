@@ -1,0 +1,4 @@
+bool flag = true;
+if (!flag || x == 10 && y != 5) {
+    return;
+}

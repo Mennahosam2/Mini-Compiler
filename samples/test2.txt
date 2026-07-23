@@ -1,0 +1,6 @@
+float total = 100.0;
+int count = 0;
+while (count < 10) {
+    total = total + 5;
+    count = count + 1;
+}

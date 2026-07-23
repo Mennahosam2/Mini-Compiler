@@ -1,0 +1,6 @@
+int i = 0;
+do {
+    i = i + 1;
+    if (i == 5) continue;
+    if (i > 10) break;
+} while (i < 20);
